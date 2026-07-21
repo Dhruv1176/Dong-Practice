@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting id</title>
+</head>
+<body>
+    <h1 id="result">Check your marks</h1>
+    <button onclick="checks()">marks</button>
+    <button onclick="check()">check grade</button>
+    <script>
+        function checks(){
+            let mark=Number(prompt("enter marks"));
+            let result= document.getElementById("result");
+            if(marks<=35){
+                result.innerHTML="student fail"
+            }else{
+                result.innerHTML="student pass"
+            }
+        }
+        function check(){
+            let marks = Number(prompt("enter marks")); 
+            let result= document.getElementById("result")
+            if(marks >= 90){
+             result.innerHTML ="your grade is A+";
+            }else if(marks>=89 && 80){
+               result.innerHTML="your grade is A"
+            }else if(marks>=79 && 70 ){
+                result.innerHTML="your grade is B"
+            }else if(marks>=69 && 60){
+                result.innerHTML="your grade is C"
+            }else if(marks>=35){
+                result.innerHTML="your grade is D"
+        }else {
+                result.innerHTML="your grade is F"
+        }
+    }
+    </script>
+</body>
+</html>

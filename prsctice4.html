@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading">Shruti</h1>
+    <button onclick="addNumber()">Add Number</button>
+    <script>
+        function addNumber(){
+            let n1=Number(prompt("enter n1:"));
+            let n2=Number(prompt("enter n2"));
+            let sum= n1+n2;
+            document.getElementById("heading").innerText=sum;
+        }
+    </script>
+</body>
+</html>
